@@ -1,0 +1,3 @@
+Hi there, my name is Adrian Vovk (AnimbusDev) and I am the developer of GEM Player, an open source recreation of the music player shown at the Google I/O 2014 event. This app is part of the Substance Open Source Project, a movement to remake all of the AOSP apps Google stopped supporting into material design. This is the replacement for the old "Music" app.
+
+Feel free to browse the source and contribute!
