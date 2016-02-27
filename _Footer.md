@@ -1,1 +1,1 @@
-Substance Open Source in collaboration with Animbus
+Substance Mobile in collaboration with Animbus
